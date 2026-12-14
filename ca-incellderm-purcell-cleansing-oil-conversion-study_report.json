@@ -860,5 +860,9 @@
       ],
       "conclusion": "Le Purcell Cleansing Oil d'INCELLDERM démontre un attrait sensoriel fort et une efficacité d'émulsification sur le marché canadien, en particulier parmi les segments aisés et B2B. Cependant, le NPS négatif (-20) et les faibles scores de protection de la barrière indiquent des points de friction liés à la sensibilité aux prix et aux préoccupations de sécurité. Les interventions stratégiques axées sur des preuves cliniques transparentes, une tarification ciblée des lots et des textures optimisées pour les climats froids sont nécessaires pour libérer la valeur potentielle de ce nettoyant botanique premium de RIMAN Skincare."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
